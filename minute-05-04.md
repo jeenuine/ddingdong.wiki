@@ -1,8 +1,9 @@
 ## 교육 진행
 1. 앱 설명 및 아키텍쳐 설명
-2. Re-training에 사용할 free image set
+1. Re-training에 사용할 free image set
    * <https://www.stockfreeimages.com/6833470/Cup-and-cup-mat.html>
-3. Inferring 속도 개선 방안
+        * alskdjflksjd
+1. Inferring 속도 개선 방안
    * python 기반의 웹 서버 프로그램 작성
    * 클라우드 서버 메모리에 Inferring 프로그램을 상주시켜놓는 방법(?)
 4. 이미지 훈련 요청시, 잘못된 사진을 전송할 경우 학습이 왜곡되는 현상을 막을 방안
